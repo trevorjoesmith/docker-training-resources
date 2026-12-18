@@ -123,15 +123,15 @@ Docker-endorsed content on Udemy enables developers and teams to train up on Doc
 Stay up-to-date with the latest Docker news, tutorials, and announcements. This section is automatically updated daily.
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Use Docker Sandboxes with Cline](https://www.docker.com/blog/docker-sandboxes-cline/) 
+
+- [Docker Sandboxes Now Come with Built-in Inference](https://www.docker.com/blog/docker-sandboxes-built-in-inference/) 
+
 - [Ito.ai is Joining Docker](https://www.docker.com/blog/ito-ai-is-joining-docker/) 
 
 - [How to Use Docker Sandboxes with Aider](https://www.docker.com/blog/docker-sandboxes-aider/) 
 
 - [How to use Docker Sandboxes with Zed and Claude Code](https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/) 
-
-- [Docker and the move to post-quantum cryptography](https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/) 
-
-- [Announcing Docker VMM GA](https://www.docker.com/blog/announcing-docker-vmm-ga/) 
 <!-- BLOG-POST-LIST:END -->
 
 [View all Docker blog posts →](https://www.docker.com/blog/)
